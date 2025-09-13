@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" /><link href="https://fonts.googleapis.com/css2?family=Cascadia+Code:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Lien vers le thème Atom One Dark pour Highlight.js -->
+    <script src="script.js"  type="module" defer></script>
+    <title>Snimple</title>
+</head>
+<body>
+    <header>
+        <span class="big-title">Snimple</span>
+        <div class="rsx-sociaux">
+            <img src="icon/github-142_svgrepo.com.svg" alt="" class="big-icon">
+            <span class="lil-title">Assfrdz</span>
+        </div>
+    </header>
+    <main>
+        <h1 class="title">Ne cherchez plus. Tout est au même endroit.</h1>
+        <p>Copier et enregistrer vos codes préférés avec cet outil. Rendez-vous sur github pour télécharger cet outil et le modifier à votre guise.</p>
+
+        <div class="search-bar">
+            <input type="text">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div class="btn-bar flex flex-wrap">
+            <button class="cta-1-dark active"> <img src="icon/javascript.svg" class="lil-icon" alt="">Javascript</button>
+            <button class="cta-1-dark"> <img src="icon/csharp.svg" class="lil-icon" alt="">Csharp</button>
+            <button class="cta-1-dark"> <img src="icon/php.svg" class="lil-icon" alt="">Php</button>
+            <button class="cta-1-dark"> <img src="icon/angular.svg" class="lil-icon" alt="">Angular</button>
+            <button class="cta-1-dark"> <img src="icon/react.svg" class="lil-icon" alt="">React</button><br>
+            <button class="cta-1-dark"> <img src="icon/symfony.svg" class="lil-icon" alt="">Symfony</button>
+            <button class="cta-1-dark"> <img src="icon/css.svg" class="lil-icon" alt="">CSS</button>
+            <button class="cta-1-dark"> <img src="icon/html.svg" class="lil-icon" alt="">HTML</button>
+            <button class="cta-1-dark"> <img src="icon/nodejs.svg" class="lil-icon" alt="">Node JS</button>
+        </div>
+        <div class="flow">
+           
+          
+        </div>
+
+
+        <button class="cta-1-dark">Voir +</button>
+
+        <h2 class="title">Ajouter votre code</h2>
+        <div class="box add animate-pulse">
+            <input type="hidden" name="id">
+            <div class="header">
+                <input type="text" value="Titre à écrire ici" class="lil-title">
+                <div class="select">
+                    <div class="langage-choose">
+                    <label for="">Langage :</label> 
+
+                        <button class="cta-1-dark"  data-img="javascript"><img src="icon/javascript.svg" alt="" class="lil-icon"></button>
+                        <button class="cta-1-dark" data-img="php"><img src="icon/php.svg" alt="" class="lil-icon"></button>
+                        <button class="cta-1-dark" data-img="csharp"><img src="icon/csharp.svg" alt="" class="lil-icon"></button>
+                        <button class="cta-1-dark" data-img="css"><img src="icon/css.svg" alt="" class="lil-icon"></button>
+                        <button class="cta-1-dark" data-img="html"><img src="icon/html.svg" alt="" class="lil-icon"></button>
+                        <button class="cta-1-dark" data-img="react"><img src="icon/react.svg" alt="" class="lil-icon"></button>
+                        <button class="cta-1-dark" data-img="angular"><img src="icon/angular.svg" alt="" class="lil-icon"></button>
+                        <button class="cta-1-dark" data-img="nodejs"><img src="icon/nodejs.svg" alt="" class="lil-icon"></button>
+                        <button class="cta-1-dark" data-img="symfony"><img src="icon/symfony.svg" alt="" class="lil-icon"></button>
+                    
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="middle">
+                <textarea name="" id="" class="code">console.log("Hello world !");</textarea>
+                <textarea name="" id="" class="explain">Explication du code</textarea>
+            </div>
+            <button class="cta-1-dark active">Ajouter</button>
+        </div>
+        <h2 class="title">C’est simple.</h2>
+        <p>Ne jonglez plus entre différents projets pour retrouver une fonction. Gagnez en temps et en efficacité dès maintenant.</p>
+
+        <button class="cta-1-dark active">Je télécharge l’outil sur Github <i class="fa-brands fa-github"></i></button>
+
+        <div class="rsx-sociaux-box">
+            <div class="rsx-sociaux"><img src="icon/github-142_svgrepo.com.svg" class="lil-icon" alt=""><a href="">Assfrdz</a></div>
+        </div>
+    </main>
+
+    <!-- Lien vers le JavaScript de Highlight.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.4.0/highlight.min.js"></script>
+    <!-- Script pour initialiser Highlight.js -->
+    <script>hljs.highlightAll();</script>
+</body>
+</html>
